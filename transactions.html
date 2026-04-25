@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Transactions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+<aside class="sidebar">
+<h2>BlockSys</h2>
+<nav>
+<a href="dashboard.html">Dashboard</a>
+<a href="transactions.html" class="active">Transactions</a>
+<a href="blocks.html">Blocks</a>
+</nav>
+</aside>
+
+<main class="main">
+<h1 class="title">Transactions</h1>
+
+<div class="card">
+<input id="sender" placeholder="Sender">
+<input id="receiver" placeholder="Receiver">
+<input id="amount" placeholder="Amount">
+<button id="addTxBtn">Add Transaction</button>
+</div>
+
+<div class="card">
+<h3>Pending</h3>
+<ul class="tx-list"></ul>
+</div>
+
+</main>
+</div>
+
+<script src="blockchain.js"></script>
+<script src="storage.js"></script>
+<script src="ui.js"></script>
+<script src="app.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+
+</body>
+</html>
